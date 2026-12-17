@@ -18,7 +18,8 @@ except IndexError:
     print("You're out of list range")
 
 ## Output
-![Uploading image.png…]()
+<img width="1031" height="402" alt="image" src="https://github.com/user-attachments/assets/756423e5-ff59-4781-9192-85b8c05d6e01" />
+
 
 ## Result
 The Output is Executed Successfully.
