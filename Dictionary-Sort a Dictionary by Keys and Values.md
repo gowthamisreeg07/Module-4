@@ -30,17 +30,28 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-d = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'kiwi': 'green'}
+```py
+data = {'banana': 'yellow', 'apple': 'red', 'cherry': 'dark red', 'mango': 'orange'}
 
-by_keys = dict(sorted(d.items()))
-by_values = dict(sorted(d.items(), key=lambda item: item[1]))
+# Sort by keys
+sorted_by_keys = dict(sorted(data.items()))
 
-print("Original dictionary:", d)
-print("Sorted by keys:", by_keys)
-print("Sorted by values:", by_values)
+# Sort by values
+sorted_by_values = dict(sorted(data.items(), key=lambda item: item[1]))
+
+print("Original dictionary:", data)
+print("Sorted by keys:", sorted_by_keys)
+print("Sorted by values:", sorted_by_values)
+```
 
 ## Sample Output
-<img width="1052" height="561" alt="image" src="https://github.com/user-attachments/assets/7303fe45-c443-4189-b83c-1d1e3b1e988e" />
+
+```
+Original dictionary: {'banana': 'yellow', 'apple': 'red', 'cherry': 'dark red', 'mango': 'orange'}
+Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'dark red', 'mango': 'orange'}
+Sorted by values: {'cherry': 'dark red', 'mango': 'orange', 'apple': 'red', 'banana': 'yellow'}
+```
+
 
 ## Result
 The Output is Executed Successfully.
